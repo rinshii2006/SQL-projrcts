@@ -1,0 +1,30 @@
+create database collegedb;
+show databases;
+use collegedb;
+create database companydb;
+create table students(student_id int ,name varchar(50),
+age int,email varchar(100),course varchar(50));
+create table courses(course_id int,course_name varchar(50),duration int,fee decimal(10,2));
+show tables;
+use companydb;
+create table employees(employee_id int, employee_name varchar(50),department varchar(30),salary decimal(10,2),joining_date date);
+insert into students values (1,"ARUN",22,"arun@gmail.com","python");
+insert into students values (2,"ANU",21,"anu@gmail.com","Django");
+insert into students values (3,"RAHUL",23,"rahul@gmail.com","React");
+insert into students values (4,"MEERA",20,"meera@gmail.com","python");
+insert into students values (5,"KIRAN",22,"kiran@gmail.com","Java");
+select * from students;
+insert into courses values(1,"python",6,50000);
+insert into courses values(2,"Django",12,90000);
+insert into courses values(3,"React",12,100000);
+select * from courses;
+drop table employees;
+insert into employees values(101,"ANU","software developer",25000,"2023-03-01");
+insert into employees values(102,"ZANNU","manger",50000,"2022-10-28");
+insert into employees values(103,"BINU","software tester",45000,"2023-05-10");
+insert into employees values(104,"LULU","data analys",25000,"2023-03-01");
+insert into employees values(105,"RINSHI","data scientist",25000,"2023-03-01");
+select * from employees;
+
+insert into students (student_id,name,course) values (6,"KEVIN","Ract");
+truncate table students;
